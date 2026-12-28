@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JobPortal - Find Your Dream Job</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>JobPortal</h1>
+        <nav>
+            <a href="#">Home</a>
+            <a href="#jobs">Find Jobs</a>
+            <a href="#about">About</a>
+            <a href="login.html" class="login-btn">Login</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h2>Find Your Dream Job Today!</h2>
+        <p>Explore thousands of job opportunities.</p>
+        <input type="text" id="searchInput"
+            placeholder="Search job title or location">
+        <button onclick="searchJobs()">Search</button>
+    </section>
+
+    <section id="jobs">
+        <h2>Latest Jobs</h2>
+        <div id="jobList"></div>
+    </section>
+
+    <section id="about">
+        <h2>About JobPortal</h2>
+        <p>JobPortal helps job seekers find suitable opportunities.</p>
+    </section>
+<section id="applicationSection" style="display:none; padding:40px 8%;">
+    <h2>Job Application Form</h2>
+
+    <form id="applicationForm">
+        <h3 id="selectedJob"></h3>
+
+        <input type="text" id="applicantName"
+        placeholder="Enter Your Full Name" required>
+
+        <br><br>
+
+        <input type="email" id="applicantEmail"
+        placeholder="Enter Your Email" required>
+
+        <br><br>
+
+        <input type="tel" id="applicantPhone"
+        placeholder="Enter Your Phone Number"
+        pattern="[0-9]{10}" maxlength="10" required>
+
+        <br><br>
+
+        <button type="submit">Submit Application</button>
+    </form>
+</section>
+
+
+
+<footer>
+    <p>Copyright 2026 JobPortal. All rights reserved.</p>
+</footer>
+
+
+    <script src="script.js"></script>
+</body>
+</html>
